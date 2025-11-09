@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+</head>
+
+<body>
+    <header>
+        <h1>Calculadora de IMC</h1>
+        <p>Calcula tu Índice de Masa Corporal y conoce tu categoría</p>
+    </header>
+
+    <main>
+        <section class="formulario">
+            <form id="formIMC">
+                <label for="peso"><strong>Peso (kg):</strong></label>
+                <input type="number" id="peso" placeholder="Ingresa tu peso" required>
+
+                <label for="altura"><strong>Altura (cm):</strong></label>
+                <input type="number" id="altura" placeholder="Ingresa tu altura" required>
+
+                <input type="submit" id="btnCalcular" value="Calcular IMC">
+            </form>
+        </section>
+
+        <section class="resultado">
+            <p id="resumen"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Desarrollado por MEIK</p>
+    </footer>
+
+    <script src="js/miJS.js"></script>
+</body>
+</html>
